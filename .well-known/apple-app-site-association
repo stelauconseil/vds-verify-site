@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "D3ZX4B4V4U.com.stelau.vdsverify",
+        "components": [
+          {
+            "/": "/vds*",
+            "comment": "Matches any URL whose path starts with /vds"
+          }
+        ]
+      }
+    ]
+  }
+}
